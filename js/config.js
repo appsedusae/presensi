@@ -6,7 +6,7 @@
 window.APP_CONFIG = {
   // URL Web App API (Deploy → Web app → URL yang berakhiran /exec)
   // Biarkan berisi XXXX untuk mencoba MODE DEMO (data contoh, tanpa server).
-  GAS_URL: 'https://script.google.com/macros/s/XXXX/exec',
+  GAS_URL: 'https://script.google.com/macros/s/AKfycby1ateXlIq3CDqAxKUJJuWzcg45alahZV5Q3QFqkMmGjCEZggTafE_uTvmb819X5EPAYg/exec',
 
   // Opsional: nama instansi untuk layar login sebelum terhubung ke server
   NAMA_INSTANSI: 'Nama Instansi',
